@@ -1,0 +1,32 @@
+:root {
+  --bg: #1c1a17;
+  --panel: #262320;
+  --panel-2: #2e2a26;
+  --line: #3c372f;
+  --cream: #ede6d9;
+  --cream-dim: #b8afa0;
+  --glaze: #4c7a73;
+  --glaze-light: #6fa89f;
+  --ochre: #c9962f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  background: var(--bg);
+  color: var(--cream);
+  font-family: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
